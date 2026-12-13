@@ -8,12 +8,6 @@ void leading_zeros() {
     (void)zeros;
 }
 
-void sum_squares() {
-    int acc = 0;
-    for (int i = -5; i <= 5; ++i) acc += i * i;
-    (void)acc;
-}
-
 void text_contains() {
     std::string text = "hidden harbor";
     std::string part = "harbor";
@@ -50,20 +44,18 @@ void balanced_sum() {
 }
 
 extern "C" int amber_signal();
+extern "C" void cobalt_haven();
+extern "C" void misty_prism();
 extern "C" void verdant_grove();
-extern "C" void frost_summit();
-extern "C" void vivid_signal();
 
 int main() {
     leading_zeros();
-    sum_squares();
     text_contains();
     integer_sqrt();
     reverse_text();
     balanced_sum();
+    cobalt_haven();
+    misty_prism();
     verdant_grove();
-    frost_summit();
-    vivid_signal();
-    return amber_signal();
     return amber_signal();
 }
