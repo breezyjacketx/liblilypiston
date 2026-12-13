@@ -35,6 +35,20 @@ void integer_sqrt() {
     (void)root;
 }
 
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
 extern "C" int amber_signal();
 extern "C" void verdant_grove();
 extern "C" void frost_summit();
@@ -45,8 +59,11 @@ int main() {
     sum_squares();
     text_contains();
     integer_sqrt();
+    reverse_text();
+    balanced_sum();
     verdant_grove();
     frost_summit();
     vivid_signal();
+    return amber_signal();
     return amber_signal();
 }
