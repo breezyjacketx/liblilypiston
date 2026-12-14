@@ -43,10 +43,25 @@ void balanced_sum() {
     (void)balanced;
 }
 
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
+void reverse_digits() {
+    int n = 12345;
+    int reversed = 0;
+    while (n > 0) {
+        reversed = reversed * 10 + (n % 10);
+        n /= 10;
+    }
+    (void)reversed;
+}
+
 extern "C" int amber_signal();
-extern "C" void cobalt_haven();
-extern "C" void misty_prism();
-extern "C" void verdant_grove();
+extern "C" void silver_signal();
+extern "C" void cobalt_willow();
 
 int main() {
     leading_zeros();
@@ -54,8 +69,9 @@ int main() {
     integer_sqrt();
     reverse_text();
     balanced_sum();
-    cobalt_haven();
-    misty_prism();
-    verdant_grove();
+    sum_squares();
+    reverse_digits();
+    silver_signal();
+    cobalt_willow();
     return amber_signal();
 }
