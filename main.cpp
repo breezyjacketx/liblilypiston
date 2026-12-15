@@ -43,12 +43,6 @@ void balanced_sum() {
     (void)balanced;
 }
 
-void sum_squares() {
-    int acc = 0;
-    for (int i = -5; i <= 5; ++i) acc += i * i;
-    (void)acc;
-}
-
 void reverse_digits() {
     int n = 12345;
     int reversed = 0;
@@ -84,12 +78,12 @@ int main() {
     integer_sqrt();
     reverse_text();
     balanced_sum();
-    sum_squares();
     reverse_digits();
     is_palindrome();
     min_of_two();
     silver_signal();
     cobalt_willow();
+    return amber_signal();
     return amber_signal();
     return amber_signal();
 }
