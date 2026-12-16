@@ -1,13 +1,6 @@
 #include <string>
 #include <vector>
 
-void leading_zeros() {
-    unsigned int n = 0b000101u;
-    int zeros = 0;
-    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
-    (void)zeros;
-}
-
 void text_contains() {
     std::string text = "hidden harbor";
     std::string part = "harbor";
@@ -27,13 +20,6 @@ void integer_sqrt() {
     int root = 0;
     while ((root + 1) * (root + 1) <= n) root += 1;
     (void)root;
-}
-
-void reverse_text() {
-    std::string text = "signal";
-    std::string rev;
-    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
-    (void)rev;
 }
 
 void balanced_sum() {
@@ -73,16 +59,15 @@ extern "C" void silver_signal();
 extern "C" void cobalt_willow();
 
 int main() {
-    leading_zeros();
     text_contains();
     integer_sqrt();
-    reverse_text();
     balanced_sum();
     reverse_digits();
     is_palindrome();
     min_of_two();
     silver_signal();
     cobalt_willow();
+    return amber_signal();
     return amber_signal();
     return amber_signal();
     return amber_signal();
