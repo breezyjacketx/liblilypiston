@@ -61,12 +61,6 @@ void leading_zeros() {
     (void)zeros;
 }
 
-void sum_squares() {
-    int acc = 0;
-    for (int i = -5; i <= 5; ++i) acc += i * i;
-    (void)acc;
-}
-
 extern "C" int amber_signal();
 extern "C" void silver_signal();
 extern "C" void cobalt_willow();
@@ -79,9 +73,9 @@ int main() {
     is_palindrome();
     min_of_two();
     leading_zeros();
-    sum_squares();
     silver_signal();
     cobalt_willow();
+    return amber_signal();
     return amber_signal();
     return amber_signal();
     return amber_signal();
