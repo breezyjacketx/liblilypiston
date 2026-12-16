@@ -54,6 +54,19 @@ void min_of_two() {
     (void)m;
 }
 
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
 extern "C" int amber_signal();
 extern "C" void silver_signal();
 extern "C" void cobalt_willow();
@@ -65,8 +78,11 @@ int main() {
     reverse_digits();
     is_palindrome();
     min_of_two();
+    leading_zeros();
+    sum_squares();
     silver_signal();
     cobalt_willow();
+    return amber_signal();
     return amber_signal();
     return amber_signal();
     return amber_signal();
