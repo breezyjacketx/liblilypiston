@@ -61,6 +61,19 @@ void leading_zeros() {
     (void)zeros;
 }
 
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
 extern "C" int amber_signal();
 extern "C" void silver_signal();
 extern "C" void cobalt_willow();
@@ -73,8 +86,11 @@ int main() {
     is_palindrome();
     min_of_two();
     leading_zeros();
+    sum_squares();
+    reverse_text();
     silver_signal();
     cobalt_willow();
+    return amber_signal();
     return amber_signal();
     return amber_signal();
     return amber_signal();
