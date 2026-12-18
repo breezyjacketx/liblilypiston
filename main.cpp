@@ -61,6 +61,39 @@ void leading_zeros() {
     (void)zeros;
 }
 
+void goat_latin_transform() {
+    std::string sentence = "I speak Goat Latin";
+    const std::string vowels = "aeiouAEIOU";
+    std::string result, word;
+    int index = 0;
+    for (std::size_t i = 0; i <= sentence.size(); ++i) {
+        if (i < sentence.size() && sentence[i] != ' ') { word.push_back(sentence[i]); continue; }
+        if (!word.empty()) {
+            ++index;
+            std::string converted = vowels.find(word[0]) != std::string::npos ? word : word.substr(1) + word[0];
+            converted += "ma";
+            converted.append(static_cast<std::size_t>(index), 'a');
+            if (!result.empty()) result.push_back(' ');
+            result += converted;
+            word.clear();
+        }
+    }
+    (void)result;
+}
+
+void reverse_only_letters() {
+    std::string s = "a-bC-dEf-ghIj";
+    auto is_letter = [](char c) { return (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z'); };
+    std::size_t left = 0, right = s.size();
+    while (left < right) {
+        --right;
+        while (left < right && !is_letter(s[left])) ++left;
+        while (left < right && !is_letter(s[right])) { if (right == 0) break; --right; }
+        if (left < right) std::swap(s[left++], s[right]);
+    }
+    (void)s;
+}
+
 extern "C" int amber_signal();
 extern "C" void silver_signal();
 extern "C" void cobalt_willow();
@@ -73,8 +106,11 @@ int main() {
     is_palindrome();
     min_of_two();
     leading_zeros();
+    goat_latin_transform();
+    reverse_only_letters();
     silver_signal();
     cobalt_willow();
+    return amber_signal();
     return amber_signal();
     return amber_signal();
     return amber_signal();
