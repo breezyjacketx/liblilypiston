@@ -94,6 +94,27 @@ void reverse_only_letters() {
     (void)s;
 }
 
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
+void extract_masked_bits_compact() {
+    unsigned int source = 0b11010110u;
+    unsigned int mask = 0b10110010u;
+    unsigned int packed = 0u;
+    unsigned int target_bit = 0u;
+    for (unsigned int bit = 0; bit < 8u; ++bit) {
+        if ((mask >> bit) & 1u) {
+            packed |= ((source >> bit) & 1u) << target_bit;
+            ++target_bit;
+        }
+    }
+    unsigned int result = packed;
+    (void)result;
+}
+
 extern "C" int amber_signal();
 extern "C" void silver_signal();
 extern "C" void cobalt_willow();
@@ -108,8 +129,11 @@ int main() {
     leading_zeros();
     goat_latin_transform();
     reverse_only_letters();
+    sum_squares();
+    extract_masked_bits_compact();
     silver_signal();
     cobalt_willow();
+    return amber_signal();
     return amber_signal();
     return amber_signal();
     return amber_signal();
