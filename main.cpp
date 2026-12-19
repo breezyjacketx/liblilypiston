@@ -94,12 +94,6 @@ void reverse_only_letters() {
     (void)s;
 }
 
-void sum_squares() {
-    int acc = 0;
-    for (int i = -5; i <= 5; ++i) acc += i * i;
-    (void)acc;
-}
-
 void extract_masked_bits_compact() {
     unsigned int source = 0b11010110u;
     unsigned int mask = 0b10110010u;
@@ -129,24 +123,8 @@ int main() {
     leading_zeros();
     goat_latin_transform();
     reverse_only_letters();
-    sum_squares();
     extract_masked_bits_compact();
     silver_signal();
     cobalt_willow();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
-    return amber_signal();
     return amber_signal();
 }
