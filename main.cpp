@@ -39,26 +39,10 @@ void reverse_digits() {
     (void)reversed;
 }
 
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
-}
-
 void min_of_two() {
     int a = 33, b = 57;
     int m = (a < b) ? a : b;
     (void)m;
-}
-
-void leading_zeros() {
-    unsigned int n = 0b000101u;
-    int zeros = 0;
-    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
-    (void)zeros;
 }
 
 void goat_latin_transform() {
@@ -118,9 +102,7 @@ int main() {
     integer_sqrt();
     balanced_sum();
     reverse_digits();
-    is_palindrome();
     min_of_two();
-    leading_zeros();
     goat_latin_transform();
     reverse_only_letters();
     extract_masked_bits_compact();
